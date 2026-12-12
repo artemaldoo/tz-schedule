@@ -1,0 +1,33 @@
+# Результаты сборки Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Локальные настройки VS Code
+.vscode/
+
+# Локальные настройки IntelliJ IDEA
+.idea/
+*.iml
+
+# Файлы с учётными данными — в репозиторий не попадают
+.env
+application-local.properties
+
+# Файлы операционной системы
+Thumbs.db
+.DS_Store
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Результаты работы программы (отчёты, PDF)
+/output/
+*.pdf
